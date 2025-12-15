@@ -1,0 +1,15 @@
+[project]
+name = "rag-enterprice"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "chromadb==0.4.2",
+    "numpy>=1.23",
+    "openai>=2.11.0",
+    "pypdf2>=3.0.0",
+    "python-dotenv>=1.2.1",
+    "sentence-transformers==2.2.2",
+    "tqdm>=4.67.1",
+]

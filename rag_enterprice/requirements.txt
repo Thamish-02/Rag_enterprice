@@ -1,0 +1,8 @@
+# Core
+chromadb==0.4.2
+sentence-transformers==2.2.2
+numpy>=1.23
+tqdm
+PyPDF2>=3.0.0
+openai
+python-dotenv
